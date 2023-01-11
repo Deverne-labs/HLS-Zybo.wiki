@@ -129,10 +129,7 @@ Configure the co-simulation tool like showed below :
 
 <p align="center"><img src="./doc/lab1/9_co_sim.png"></p>
 
-If everything went well a "passed" prompt should appear
-
-<p align="center"><img src="./doc/lab1/10_co_sim_passed.png"></p>
-
+If everything went well a "pass" mention should appear
 We can take a look at the waveform, clic on the wave icon located on the top left corner of the IDE.
 
 <p align="center"><img src="./doc/lab1/12_view_wave_button.png"></p>
