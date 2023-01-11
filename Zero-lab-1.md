@@ -1,4 +1,3 @@
-# Zero-lab-1
 Welcome to this lab in which you will learn how to create a pattern generator ; the one o' one IP for image processing.
 It is a fairly common IP to use in order to evaluate other image processing IP response to different kind of stimulus.
 
@@ -81,8 +80,7 @@ The idea behing dataflow validation is to make sure our program describe correct
 
 To do so, execute a C simulation. The processing menu is located on the top left corner of the IDE  
 
-<p align="center"><img src="./doc/lab1/5_process_menu.png
-"></p>
+<p align="center"><img src="./doc/lab1/5_process_menu.png"></p>
 
 A standard C compilation occurs, the freshly compiled C program is then execute within vitis hls.
 
@@ -92,8 +90,7 @@ Since we are working with images, the ideal test would be an inspection our the 
 
 Pattern should appear like so : 
 
-<p align="center"><img src="./doc/lab1/6_result_tpg.png
-"></p>
+<p align="center"><img src="./doc/lab1/6_result_tpg.png"></p>
 
 We can edit the source code in order to generate different kind of pattern. Once We've decided which pattern we need and inspected it we can move to gate development.
 
