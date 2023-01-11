@@ -33,8 +33,7 @@ In the next add tab add the provided testbench file located in the "src" folder
 
 In the final tab select the target FPGA part
 
-<p align="center"><img src="./doc/lab1/4_select_part.png
-"></p>
+<p align="center"><img src="./doc/lab1/4_select_part.png"></p>
 
 Now the project is correctly configured you can explore the design source structure. We can see the IP interface list description in the main function located in pattern_generator.cpp, we offtenly call this function the "IP layout"
 
