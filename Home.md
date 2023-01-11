@@ -18,3 +18,5 @@ HLS technologies allows this breakthrough by
 - automate validation procedure and add early bug detection features
 
 There are some common thoughts on HLS tools such as "not ressource efficient", which was true in the past in the case of Vivado design suite, and it will be possible to acheive better ressource optimizations using classical methods (using HDL) however the cost for these optimization gets outragesly higher with HLS tools getting more efficient with continuous releases. 
+
+To find out more, take a look at HLS first lab https://github.com/Deverne-labs/HLS-Zybo/wiki/Zero-lab-1
