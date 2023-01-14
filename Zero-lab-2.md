@@ -1,5 +1,17 @@
-# Coming soon : Zero-lab-2
-Welcome to this lab in which you will learn how to create a simple DMA reading an image from a shared memory and transmit signal with a stream fashion.
+Welcome to this lab in which you will learn how to create a simple DMA reading an image from a shared memory and transmit signal in a stream fashion.
+In most video processing designs, image data are stored in external memories outside the FPGA chip. This is because images are like very large arrays off data for example, let's take an RGB full HD image uncompressed, the size of the "array" would be :
+
+S = 1920*1080*24 b ~= 6.2 MB
+
+Storing this array insied the zybo board would not be possible since the FPGA implemented on it is a XC7Z020 which have only 630 KB.
+In fact, we would need to use 10 Zybo boards just for storage..Not the best idea, this is the situation where external memories becomes very handy. This ICs are made for storage larger amount of data with high speed access.
+
+There are a couple of things to take into account when working with external memories
+- storage capabilities (how many images can we store in it ?)
+- storage access latency (what's the response delay of memorie before i can get my first pixel ?)
+- bandwhidth (how many images can we read/write at the same time ?)
+
+In most video processing applications memory access bandwidth is offtenly the limitant factor. Designing an efficient DMA IP is critical to ensure the highgest stability and frame rate processing of a video processing design.
 
 ## Step 1 : System design
 Like for any engineering subject we start of with a drawing of our IP; at this stage we do not have to consider which technology we might be using, we focus on the "what" not on the "how".
