@@ -30,7 +30,7 @@ In order to do so, we need a "local memory buffer" (also called line buffer in t
 
 A synoptic diagram of the design is given below :
 
-<p align="center"><img src="./doc/lab2/lab2-synoptic.png"></p>
+<p align="center"><img src="./doc/lab2/synoptic.png"></p>
 
 
 ## Step 2 : Dataflow development
@@ -41,25 +41,24 @@ In our case, we have to find a way to describe
 - AXI4 interface
 - AXI4 stream interface
 - line buffer
-- Generic AXI4 stream consummer
+- Generic AXI4 stream provider
 
 As best practice, we tend to consider first interfaces and testbench componens before getting into the internal components. We offtently refer to this step as "establishing layout"
 
 
-*comming soon*
+
+
 
 ## Step 3 : Dataflow validation
 Once with described our first version of the dataflow we are able to validate the correct description of our function. We will not evaluate, at this stage, the real-time processing factor ; In other terms, we want to validate that the image is red from the external memory model, transfered to the line buffer and finally consumed by the processing IP model on the output.
 
 This phase offently confuse most gateware designers because we are still far from FPGA implementation. Remember that most of embedded algorithms were firstly designed on a MBSE (Model Base System Engineering) using dedicated software like Simulink/Matlab. We're not applying much different method here.
 
-In order to perform dataflow validation on Vitis HLS start "C simulation" using this icon
-
-*comming soon*
+In order to perform dataflow validation on Vitis HLS start "C simulation"
 
 You will see that C simulation is nothing more than compiling the C program and execute it.
 
-Open ImageJ select import>text image navigate to ** and open Output.txt, this image should look exactly like your input image.
+Open ImageJ select import>text image navigate to ** and open Pattern_out.txt, this image should look exactly like your input image.
 
 To perform a proper verification, use Process > Image calculator, select Input.txt and Output.txt and perform substraction. The output of this process should be a black image.
 
