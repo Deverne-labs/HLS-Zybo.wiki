@@ -30,7 +30,7 @@ In order to do so, we need a "local memory buffer" (also called line buffer in t
 
 A synoptic diagram of the design is given below :
 
-<p align="center"><img src="./doc/lab1/lab2-synoptic.png"></p>
+<p align="center"><img src="./doc/lab2/lab2-synoptic.png"></p>
 
 
 ## Step 2 : Dataflow development
